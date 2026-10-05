@@ -40,8 +40,6 @@ Welcome to the official IGMI Wiki.
 
 * [[Minecraft-Versions]]
 * [[Fabric]]
-* [[Forge]]
-* [[NeoForge]]
 
 ## Troubleshooting
 
