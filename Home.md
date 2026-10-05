@@ -1,35 +1,70 @@
-# Installation
+# IGMI — In-Game-Mod-Installer
 
-## Requirements
+Welcome to the official IGMI Wiki.
 
-Before installing IGMI, make sure you have:
+**IGMI (In-Game-Mod-Installer)** is a Minecraft mod designed to make mod management easier by bringing mod discovery and management directly into the game.
 
-* Minecraft installed
-* A supported Minecraft version
-* The required mod loader for your IGMI version
-* Java installed and configured for Minecraft
+## Features
 
-## Installing IGMI
+* Discover mods without leaving Minecraft
+* Install mods in-game
+* Manage installed mods
+* Remove mods
+* Update mods
+* Handle mod dependencies
+* View mod information
+* Manage downloads
+* Access IGMI settings
 
-1. Download the correct IGMI version for your Minecraft version.
-2. Open your Minecraft instance folder.
-3. Locate the `mods` folder.
-4. Place the IGMI `.jar` file inside the `mods` folder.
-5. Start Minecraft using the required mod loader.
-6. Launch the game and open IGMI.
+## Getting Started
 
-## Important
+* [[Installation]]
+* [[First-Launch]]
+* [[Basic-Usage]]
 
-Always download IGMI from an official or trusted source. Make sure the IGMI version matches your Minecraft version.
+## Mod Management
 
-## Updating IGMI
+* [[Finding-Mods]]
+* [[Installing-Mods]]
+* [[Updating-Mods]]
+* [[Removing-Mods]]
+* [[Dependencies]]
 
-Before updating:
+## Configuration
 
-1. Close Minecraft.
-2. Remove the old IGMI version.
-3. Download the new version.
-4. Place the new `.jar` in the `mods` folder.
-5. Launch Minecraft again.
+* [[IGMI-Settings]]
+* [[Download-Settings]]
+* [[Mod-Sources]]
 
-Keep backups of your mods and configuration files before major updates.
+## Compatibility
+
+* [[Minecraft-Versions]]
+* [[Fabric]]
+* [[Forge]]
+* [[NeoForge]]
+
+## Troubleshooting
+
+* [[Installation-Problems]]
+* [[Mod-Conflicts]]
+* [[Download-Errors]]
+* [[Crash-Reports]]
+
+## Development
+
+* [[Building-IGMI]]
+* [[Project-Structure]]
+* [[Contributing]]
+* [[API-and-Integrations]]
+
+## Safety
+
+* [[Mod-Verification]]
+* [[Download-Safety]]
+
+## More
+
+* [[FAQ]]
+* [[Changelog]]
+
+> **Note:** Features and supported platforms may change between IGMI versions. Always check the documentation for your specific version.
