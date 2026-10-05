@@ -1,23 +1,35 @@
-Welcome to the IGMI Wiki.
+# Installation
 
-IGMI — In-Game-Mod-Installer lets you discover, install, manage, update, and remove Minecraft mods directly from inside the game.
+## Requirements
 
-🚀 What is IGMI?
+Before installing IGMI, make sure you have:
 
-IGMI is designed to make Minecraft mod management easier without requiring players to repeatedly leave the game and manually move .jar files.
+* Minecraft installed
+* A supported Minecraft version
+* The required mod loader for your IGMI version
+* Java installed and configured for Minecraft
 
-✨ Features
-🔍 Discover mods
-📥 Install mods in-game
-🔄 Update installed mods
-🗑️ Remove mods
-🧩 Handle mod dependencies
-🎮 Check Minecraft compatibility
-⚙️ Manage installed mods
-🛠️ Built-in error handling
-📦 Support for multiple Minecraft versions
-🎮 Compatibility
+## Installing IGMI
 
-IGMI supports multiple Minecraft versions and mod-loader environments.
+1. Download the correct IGMI version for your Minecraft version.
+2. Open your Minecraft instance folder.
+3. Locate the `mods` folder.
+4. Place the IGMI `.jar` file inside the `mods` folder.
+5. Start Minecraft using the required mod loader.
+6. Launch the game and open IGMI.
 
-Check the Compatibility section for the currently supported versions.
+## Important
+
+Always download IGMI from an official or trusted source. Make sure the IGMI version matches your Minecraft version.
+
+## Updating IGMI
+
+Before updating:
+
+1. Close Minecraft.
+2. Remove the old IGMI version.
+3. Download the new version.
+4. Place the new `.jar` in the `mods` folder.
+5. Launch Minecraft again.
+
+Keep backups of your mods and configuration files before major updates.
